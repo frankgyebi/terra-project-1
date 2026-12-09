@@ -1,0 +1,11 @@
+calculator/
+|-- __init__.py
+|-- main.py          Application entry point
+|-- interface.py     Tkinter desktop interface
+|-- calculator.py    Safe scientific expression engine
+|-- history.py       JSON calculation history
+|-- history.json     Created on first saved calculation
+|-- assets/
+    |-- icons/
+
+Run from the repository root with: python -m calculator.main
